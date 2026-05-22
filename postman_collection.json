@@ -1,0 +1,39 @@
+{
+	"info": {
+		"name": "Social Network Homework",
+		"schema": "https://getpostman.com"
+	},
+	"item": [
+		{
+			"name": "Register User",
+			"request": {
+				"method": "POST",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"ivan_ivanov\",\n    \"password\": \"qwerty12345\",\n    \"first_name\": \"Иван\",\n    \"last_name\": \"Иванов\",\n    \"birthdate\": \"2000-01-01\",\n    \"gender\": \"male\",\n    \"interests\": \"Программирование, футбол\",\n    \"city\": \"Москва\"\n}"
+				},
+				"url": { "raw": "http://127.0.0", "host": ["127", "0", "0", "1"], "port": "8000", "path": ["user", "register"] }
+			}
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"ivan_ivanov\",\n    \"password\": \"qwerty12345\"\n}"
+				},
+				"url": { "raw": "http://127.0.0", "host": ["127", "0", "0", "1"], "port": "8000", "path": ["login"] }
+			}
+		},
+		{
+			"name": "Get User Profile",
+			"request": {
+				"method": "GET",
+				"url": { "raw": "http://127.0.0", "host": ["127", "0", "0", "1"], "port": "8000", "path": ["user", "get", "1"] }
+			}
+		}
+	]
+}
